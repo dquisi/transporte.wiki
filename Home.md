@@ -11,5 +11,8 @@ ups.edu.ec.enums (ENUMERACIONES)
 Nota: Utilizar en lo posible NAMEDQUERIES para consultar y con paso de parametros con nombre.
 
 Para una mayor información sobre convenciones de programación dirigir al siguiente dirección web
-
+JAVA
 http://www.um.es/docencia/vjimenez/ficheros/practicas/ConvencionesCodigoJava.pdf
+
+BASE DE DATOS
+http://isw.siu.edu.ar/recursos/SIU-Mapuche-ConvencionesBD.doc
