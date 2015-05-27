@@ -12,3 +12,6 @@ Estructura
 
 Nota: Utilizar en lo posible NAMEDQUERIES para consultar y con paso de parametros con nombre.
 
+Para una mayor información sobre convenciones de programación dirigir al siguiente dirección web
+
+http://www.um.es/docencia/vjimenez/ficheros/practicas/ConvencionesCodigoJava.pdf
