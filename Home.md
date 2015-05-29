@@ -21,3 +21,10 @@ http://www.um.es/docencia/vjimenez/ficheros/practicas/ConvencionesCodigoJava.pdf
 
 BASE DE DATOS
 http://isw.siu.edu.ar/recursos/SIU-Mapuche-ConvencionesBD.doc
+
+CONFIGURACIÓN DE CONEXIÓN A BASE DE DATOS:
+
+Nombre de la base de datos: TRANSPORTE_DB
+La contraseña para la base de datos : manager
+Usuario de base de datos: postgres
+Nombre del persistent :  TransportePU
