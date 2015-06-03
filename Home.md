@@ -28,3 +28,8 @@ Nombre de la base de datos: TRANSPORTE_DB
 La contraseña para la base de datos : manager
 Usuario de base de datos: postgres
 Nombre del persistent :  TransportePU
+
+
+MAVEN:
+
+http://static1.1.sqspcdn.com/static/f/923743/15025126/1320942755733/Tutorial_de_Maven_3_Erick_Camacho.pdf?token=%2BWaw95TTtp2A6Pz4colH22DyeF8%3D
